@@ -1,0 +1,1 @@
+# JorgeGuilhermeZaninSkraba_AtividadePatterns
